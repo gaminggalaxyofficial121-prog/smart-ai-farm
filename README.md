@@ -1,0 +1,2 @@
+# smart-ai-farm
+AI DECISION MAKING IN FARMING PROJECT
